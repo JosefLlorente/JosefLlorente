@@ -4,7 +4,6 @@ I’m a **Computer Science student currently studying at Mapúa Malayan Colleges
 
 ### 🌱 Current Interests
 - Web Development  
-- Application Development  
-- Quantitative Finance  
+- Application Development    
 
 I enjoy learning by building, experimenting, and breaking things along the way. I’m highly eager to learn new technologies and concepts, and I’m always open to improving my skills and expanding my perspective.
